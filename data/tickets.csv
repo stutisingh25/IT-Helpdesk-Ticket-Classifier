@@ -1,0 +1,501 @@
+ticket,category
+My laptop won't connect to WiFi,Network Issue
+Cannot access internet,Network Issue
+WiFi keeps disconnecting,Network Issue
+Slow network connection,Network Issue
+VPN not working,Network Issue
+Cannot connect to server,Network Issue
+Network cable unplugged,Network Issue
+Internet connection drops,Network Issue
+No internet access,Network Issue
+Router not responding,Network Issue
+Ethernet port not working,Network Issue
+Cannot ping server,Network Issue
+Network timeout error,Network Issue
+WiFi signal weak,Network Issue
+Cannot access network shares,Network Issue
+DHCP not assigning IP,Network Issue
+DNS resolution failed,Network Issue
+Firewall blocking connection,Network Issue
+Proxy server error,Network Issue
+Network latency high,Network Issue
+Bandwidth issues,Network Issue
+Cannot map network drive,Network Issue
+Network printer offline,Network Issue
+Slow file transfer,Network Issue
+VPN authentication failed,Network Issue
+Cannot connect to VPN,Network Issue
+WiFi authentication error,Network Issue
+Network adapter not found,Network Issue
+IP address conflict,Network Issue
+Subnet mask incorrect,Network Issue
+Gateway unreachable,Network Issue
+Packet loss detected,Network Issue
+Network loop detected,Network Issue
+Switch port error,Network Issue
+VLAN configuration issue,Network Issue
+MAC address filtering,Network Issue
+Cannot access intranet,Network Issue
+Network congestion,Network Issue
+Load balancer error,Network Issue
+CDN not working,Network Issue
+SSL certificate error,Network Issue
+HTTPS not working,Network Issue
+Port blocked,Network Issue
+NAT translation error,Network Issue
+QoS configuration,Network Issue
+Network monitoring down,Network Issue
+SNMP trap error,Network Issue
+Netflow not collecting,Network Issue
+Cannot access cloud services,Network Issue
+API gateway timeout,Network Issue
+CDN cache issue,Network Issue
+DNS server down,Network Issue
+Recursive DNS query failed,Network Issue
+Zone transfer error,Network Issue
+Cannot resolve hostname,Network Issue
+DNS propagation delay,Network Issue
+PTR record missing,Network Issue
+ SPF record error,Network Issue
+DKIM verification failed,Network Issue
+DMARC policy issue,Network Issue
+Email delivery failed,Network Issue
+SMTP relay error,Network Issue
+IMAP connection timeout,Network Issue
+POP3 authentication failed,Network Issue
+Exchange server down,Network Issue
+Mail queue stuck,Network Issue
+Spam filter blocking emails,Network Issue
+Email quota exceeded,Network Issue
+Mailbox full,Network Issue
+Calendar sync error,Network Issue
+Outlook not connecting,Network Issue
+Office 365 login issue,Network Issue
+Teams not loading,Network Issue
+SharePoint access denied,Network Issue
+OneDrive sync error,Network Issue
+Azure AD sync failed,Network Issue
+SSO not working,Network Issue
+MFA setup required,Network Issue
+Account locked out,Network Issue
+Password expired,Network Issue
+AD replication error,Network Issue
+Group policy not applying,Network Issue
+Roaming profile issue,Network Issue
+Home drive not mapping,Network Issue
+Print server down,Network Issue
+Cannot find printer,Network Issue
+Print job stuck in queue,Network Issue
+Printer offline,Network Issue
+Low toner warning,Network Issue
+Paper jam error,Network Issue
+Print quality poor,Network Issue
+Duplex not working,Network Issue
+Scanner not detected,Network Issue
+Fax line down,Network Issue
+Plotter error,Network Issue
+Printer driver missing,Network Issue
+Cannot install printer,Network Issue
+Default printer wrong,Network Issue
+Print spooler error,Network Issue
+Network printer busy,Network Issue
+Forgot Windows password,Password Reset
+Need password reset,Password Reset
+Account locked,Password Reset
+Password expired,Password Reset
+Cannot login,Password Reset
+Reset my password,Password Reset
+Forgot admin password,Password Reset
+Password not working,Password Reset
+Account disabled,Password Reset
+Need new password,Password Reset
+Password complexity error,Password Reset
+Password history conflict,Password Reset
+Must change password,Password Reset
+Password sync failed,Password Reset
+AD password not syncing,Password Reset
+Cannot reset password online,Password Reset
+SSO password issue,Password Reset
+MFA not working,Password Reset
+Smart card error,Password Reset
+Token not recognized,Password Reset
+Biometric login failed,Password Reset
+Fingerprint not working,Password Reset
+Face recognition error,Password Reset
+PIN forgotten,Password Reset
+Pattern lock forgotten,Password Reset
+Password hint not helping,Password Reset
+Security questions failed,Password Reset
+Email verification not received,Password Reset
+SMS code not arriving,Password Reset
+Authenticator app error,Password Reset
+Recovery code lost,Password Reset
+Backup codes exhausted,Password Reset
+Account recovery failed,Password Reset
+Password reset link expired,Password Reset
+Temporary password not working,Password Reset
+Force password change,Password Reset
+Password policy violation,Password Reset
+Common password rejected,Password Reset
+Dictionary word blocked,Password Reset
+Personal info in password,Password Reset
+Keyboard pattern detected,Password Reset
+Reused password detected,Password Reset
+Compromised password warning,Password Reset
+Breached account alert,Password Reset
+Suspicious login activity,Password Reset
+Unusual login location,Password Reset
+Multiple failed attempts,Password Reset
+Brute force detected,Password Reset
+Account takeover suspected,Password Reset
+Credential stuffing alert,Password Reset
+Session hijacking warning,Password Reset
+OAuth token expired,Password Reset
+Refresh token invalid,Password Reset
+Access token revoked,Password Reset
+Session timeout error,Password Reset
+Cookie cleared unexpectedly,Password Reset
+Local storage cleared,Password Reset
+Incognito mode issue,Password Reset
+Private browsing error,Password Reset
+Remember me not working,Password Reset
+Auto-fill not working,Password Reset
+Password manager sync failed,Password Reset
+LastPass not accessible,Password Reset
+1Password sync error,Password Reset
+Bitwarden vault locked,Password Reset
+KeePass database corrupted,Password Reset
+Chrome password manager,Password Reset
+Firefox saved passwords,Password Reset
+Edge credential manager,Password Reset
+Safari keychain access,Password Reset
+iCloud keychain sync,Password Reset
+Windows credential manager,Password Reset
+Mac keychain error,Password Reset
+Linux keyring issue,Password Reset
+Gnome keyring locked,Password Reset
+KDE wallet error,Password Reset
+Secret service not available,Password Reset
+Libsecret error,Password Reset
+Encrypted volume password,Password Reset
+BitLocker recovery key,Password Reset
+FileVault password,Password Reset
+LUKS passphrase,Password Reset
+Encryption key lost,Password Reset
+Recovery partition access,Password Reset
+BIOS password forgotten,Password Reset
+UEFI password reset,Password Reset
+TPM error,Password Reset
+Secure Boot issue,Password Reset
+Boot loader password,Password Reset
+GRUB password forgotten,Password Reset
+Root password reset,Password Reset
+Sudo password issue,Password Reset
+Admin account recovery,Password Reset
+Domain admin password,Password Reset
+Enterprise admin recovery,Password Reset
+Directory services restore,Password Reset
+Directory services mode,Password Reset
+DSRM password,Password Reset
+Safe mode password,Password Reset
+Administrator account,Password Reset
+Printer not printing,Hardware Problem
+Monitor not working,Hardware Problem
+Keyboard not responding,Hardware Problem
+Mouse not working,Hardware Problem
+Computer won't start,Hardware Problem
+Blue screen of death,Hardware Problem
+Overheating issue,Hardware Problem
+Fan making noise,Hardware Problem
+Hard drive failure,Hardware Problem
+RAM error,Hardware Problem
+Graphics card issue,Hardware Problem
+Power supply problem,Hardware Problem
+Motherboard failure,Hardware Problem
+CPU overheating,Hardware Problem
+USB port not working,Hardware Problem
+Speaker no sound,Hardware Problem
+Microphone not detected,Hardware Problem
+Webcam not working,Hardware Problem
+Headphone jack broken,Hardware Problem
+HDMI port not working,Hardware Problem
+DisplayPort error,Hardware Problem
+Screen flickering,Hardware Problem
+Dead pixels,Hardware Problem
+Backlight bleeding,Hardware Problem
+Color calibration issue,Hardware Problem
+Resolution stuck,Hardware Problem
+Multiple monitors not working,Hardware Problem
+Docking station error,Hardware Problem
+Thunderbolt not working,Hardware Problem
+USB-C charging issue,Hardware Problem
+Laptop battery not charging,Hardware Problem
+Battery swollen,Hardware Problem
+Battery life poor,Hardware Problem
+Charger not working,Hardware Problem
+Power adapter error,Hardware Problem
+Surge protector tripped,Hardware Problem
+UPS battery low,Hardware Problem
+Power outage damage,Hardware Problem
+Electrical smell,Hardware Problem
+Smoke from computer,Hardware Problem
+Spilled liquid on laptop,Hardware Problem
+Drop damage,Hardware Problem
+Screen cracked,Hardware Problem
+Hinge broken,Hardware Problem
+Keyboard key stuck,Hardware Problem
+Trackpad not clicking,Hardware Problem
+Touchscreen not responding,Hardware Problem
+Fingerprint reader broken,Hardware Problem
+SD card reader not working,Hardware Problem
+SIM card tray stuck,Hardware Problem
+Headphone port dusty,Hardware Problem
+Port covers missing,Hardware Problem
+Rubber feet missing,Hardware Problem
+Screws loose,Hardware Problem
+Case cracked,Hardware Problem
+Bezel scratched,Hardware Problem
+Screen protector peeling,Hardware Problem
+Sticker residue,Hardware Problem
+Dust inside screen,Hardware Problem
+Dead pixel cluster,Hardware Problem
+Light bleeding,Hardware Problem
+Backlight uneven,Hardware Problem
+Color tint,Hardware Problem
+Gamma incorrect,Hardware Problem
+Contrast too high,Hardware Problem
+Brightness flickering,Hardware Problem
+Refresh rate wrong,Hardware Problem
+V-sync issue,Hardware Problem
+Screen tearing,Hardware Problem
+Ghosting effect,Hardware Problem
+Motion blur,Hardware Problem
+Input lag,Hardware Problem
+Response time slow,Hardware Problem
+Overdrive artifact,Hardware Problem
+Black crush,Hardware Problem
+White saturation,Hardware Problem
+Color banding,Hardware Problem
+Dithering visible,Hardware Problem
+Pixel pitch wrong,Hardware Problem
+PPI too low,Hardware Problem
+Scaling issue,Hardware Problem
+Text blurry,Hardware Problem
+Font rendering,Hardware Problem
+ClearType issue,Hardware Problem
+HDR not working,Hardware Problem
+Dolby Vision error,Hardware Problem
+HDR calibration,Hardware Problem
+Color gamut limited,Hardware Problem
+Color accuracy,Hardware Problem
+Delta E too high,Hardware Problem
+White point wrong,Hardware Problem
+Color temperature,Hardware Problem
+Gamma curve,Hardware Problem
+ICC profile error,Hardware Problem
+Color space mismatch,Hardware Problem
+HDR metadata,Hardware Problem
+EDID corruption,Hardware Problem
+DisplayID error,Hardware Problem
+MCCS not working,Hardware Problem
+DDC/CI not responding,Hardware Problem
+Unable to install Microsoft Office,Software Bug
+Windows update stuck,Software Bug
+Application crashes,Software Bug
+Software not launching,Software Bug
+DLL missing error,Software Bug
+Runtime error,Software Bug
+Out of memory error,Software Bug
+Disk space full,Software Bug
+Installation failed,Software Bug
+Uninstall not working,Software Bug
+Upgrade failed,Software Bug
+Patch installation error,Software Bug
+Service pack issue,Software Bug
+Hotfix problem,Software Bug
+Cumulative update failed,Software Bug
+Feature update stuck,Software Bug
+Rollback failed,Software Bug
+Compatibility issue,Software Bug
+Legacy software error,Software Bug
+32-bit on 64-bit,Software Bug
+64-bit on 32-bit,Software Bug
+ARM compatibility,Software Bug
+Windows on ARM,Software Bug
+x86 emulation,Software Bug
+Virtualization issue,Software Bug
+Hyper-V error,Software Bug
+VMware problem,Software Bug
+VirtualBox crash,Software Bug
+Docker not starting,Software Bug
+Kubernetes error,Software Bug
+Container runtime,Software Bug
+Pod not starting,Software Bug
+Image pull error,Software Bug
+Registry error,Software Bug
+Registry corruption,Software Bug
+Registry key missing,Software Bug
+Group policy error,Software Bug
+Profile issue,Software Bug
+User profile corrupt,Software Bug
+System restore failed,Software Bug
+Backup not working,Software Bug
+Restore point missing,Software Bug
+System image recovery,Software Bug
+Recovery partition,Software Bug
+WinRE not working,Software Bug
+Safe mode boot,Software Bug
+Boot configuration,Software Bug
+BCD error,Software Bug
+MBR corruption,Software Bug
+GPT issue,Software Bug
+Partition table,Software Bug
+Disk management,Software Bug
+Volume corruption,Software Bug
+File system error,Software Bug
+CHKDSK required,Software Bug
+Bad sectors,Software Bug
+Disk failure imminent,Software Bug
+RAID array degraded,Software Bug
+RAID controller,Software Bug
+Hot spare failed,Software Bug
+Storage pool error,Software Bug
+Space issues,Software Bug
+Deduplication,Software Bug
+Compression error,Software Bug
+Encryption error,Software Bug
+BitLocker issue,Software Bug
+EFS recovery,Software Bug
+File permission,Software Bug
+Access denied,Software Bug
+Ownership issue,Software Bug
+Inheritance problem,Software Bug
+Audit failure,Software Bug
+Shadow copy,Software Bug
+Previous versions,Software Bug
+Volume shadow copy,Software Bug
+Backup exec,Software Bug
+Veeam error,Software Bug
+Arcserve issue,Software Bug
+Commvault failure,Software Bug
+NetBackup error,Software Bug
+TSM problem,Software Bug
+Barracuda backup,Software Bug
+Druva inSync,Software Bug
+CrashPlan,Software Bug
+Carbonite error,Software Bug
+Backblaze issue,Software Bug
+IDrive sync,Software Bug
+Dropbox sync,Software Bug
+Google Drive,Software Bug
+OneDrive sync,Software Bug
+SharePoint sync,Software Bug
+Box sync,Software Bug
+Egnyte error,Software Bug
+pCloud sync,Software Bug
+MEGA sync,Software Bug
+Sync.com issue,Software Bug
+Tresorit error,Software Bug
+SpiderOak,Software Bug
+Seafile,Software Bug
+Nextcloud,Software Bug
+Need VPN access,Access Request
+Request admin rights,Access Request
+Folder access denied,Access Request
+Need software license,Access Request
+SharePoint permission,Access Request
+Database access request,Access Request
+Shared mailbox access,Access Request
+Calendar permission,Access Request
+Distribution list membership,Access Request
+Security group membership,Access Request
+File share access,Access Request
+Network drive access,Access Request
+Remote desktop access,Access Request
+Server access,Access Request
+Application access,Access Request
+System access,Access Request
+Service account request,Access Request
+API access,Access Request
+Cloud access,Access Request
+Azure AD access,Access Request
+Office 365 license,Access Request
+Teams access,Access Request
+OneDrive access,Access Request
+Exchange Online access,Access Request
+SharePoint Online access,Access Request
+Power BI access,Access Request
+Power Apps access,Access Request
+Power Automate access,Access Request
+Dynamics 365 access,Access Request
+Azure subscription access,Access Request
+AWS access,Access Request
+GCP access,Access Request
+SaaS access,Access Request
+Third-party access,Access Request
+Partner access,Access Request
+Vendor access,Access Request
+Contractor access,Access Request
+Temporary access,Access Request
+Guest access,Access Request
+External user access,Access Request
+B2B collaboration,Access Request
+B2C integration,Access Request
+Federated access,Access Request
+SAML access,Access Request
+OAuth access,Access Request
+API key access,Access Request
+Service principal access,Access Request
+Managed identity access,Access Request
+Key vault access,Access Request
+Secret access,Access Request
+Certificate access,Access Request
+SSH access,Access Request
+RDP access,Access Request
+VPN access,Access Request
+Remote access,Access Request
+Mobile access,Access Request
+Device access,Access Request
+BYOD access,Access Request
+Personal device,Access Request
+Corporate device,Access Request
+Managed device,Access Request
+Compliant device,Access Request
+Registered device,Access Request
+Enrolled device,Access Request
+MDM access,Access Request
+MAM access,Access Request
+Intune access,Access Request
+Endpoint Manager,Access Request
+Configuration Manager,Access Request
+SCCM access,Access Request
+MECM access,Access Request
+Group policy access,Access Request
+AD access,Access Request
+LDAP access,Access Request
+Active Directory access,Access Request
+Domain access,Access Request
+Forest access,Access Request
+OU access,Access Request
+GPO access,Access Request
+Admin access,Access Request
+Privileged access,Access Request
+Elevated access,Access Request
+ sudo access,Access Request
+root access,Access Request
+Administrator access,Access Request
+System admin,Access Request
+Domain admin,Access Request
+Enterprise admin,Access Request
+Schema admin,Access Request
+Built-in admin,Access Request
+Service admin,Access Request
+Application admin,Access Request
+Database admin,Access Request
+Network admin,Access Request
+Security admin,Access Request
+Compliance admin,Access Request
+Audit admin,Access Request
+Reader access,Access Request
+Contributor access,Access Request
+Owner access,Access Request
