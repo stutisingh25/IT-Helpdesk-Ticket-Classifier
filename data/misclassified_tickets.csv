@@ -1,0 +1,33 @@
+ticket,true_category,predicted_category,is_correct
+Access token revoked,Password Reset,Access Request,False
+Duplex not working,Network Issue,Hardware Problem,False
+Email verification not received,Password Reset,Network Issue,False
+CHKDSK required,Software Bug,Network Issue,False
+Spilled liquid on laptop,Hardware Problem,Software Bug,False
+Overheating issue,Hardware Problem,Software Bug,False
+Power supply problem,Hardware Problem,Software Bug,False
+Security questions failed,Password Reset,Network Issue,False
+Mailbox full,Network Issue,Hardware Problem,False
+KDE wallet error,Password Reset,Software Bug,False
+Office 365 license,Access Request,Network Issue,False
+Rollback failed,Software Bug,Network Issue,False
+File permission,Software Bug,Access Request,False
+Enterprise admin,Access Request,Password Reset,False
+Auto-fill not working,Password Reset,Hardware Problem,False
+Deduplication,Software Bug,Hardware Problem,False
+DisplayID error,Hardware Problem,Software Bug,False
+Power adapter error,Hardware Problem,Software Bug,False
+OneDrive sync error,Network Issue,Software Bug,False
+Authenticator app error,Password Reset,Software Bug,False
+NAT translation error,Network Issue,Software Bug,False
+Fingerprint not working,Password Reset,Hardware Problem,False
+Calendar sync error,Network Issue,Software Bug,False
+Private browsing error,Password Reset,Software Bug,False
+Scaling issue,Hardware Problem,Software Bug,False
+Response time slow,Hardware Problem,Network Issue,False
+Smart card error,Password Reset,Software Bug,False
+Boot configuration,Software Bug,Network Issue,False
+Hot spare failed,Software Bug,Network Issue,False
+EDID corruption,Hardware Problem,Software Bug,False
+Paper jam error,Network Issue,Software Bug,False
+Docking station error,Hardware Problem,Software Bug,False
